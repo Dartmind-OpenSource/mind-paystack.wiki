@@ -4,7 +4,7 @@ Core Skeleton Structure
 
 
 **Description:**
-```markdown
+
 Implement the core skeleton structure of the SDK with all necessary classes, interfaces, and function signatures.
 
 ## Base Structures
@@ -212,4 +212,4 @@ lib/
 - Example implementation for each component
 - Clean architecture principles followed
 - Type safety ensured
-```
+
