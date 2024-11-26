@@ -1,7 +1,8 @@
 Core Skeleton Structure
 
 **Title:** Setup Core Skeleton Classes and Function Signatures
-**Labels:** foundation, architecture, high-priority
+
+
 **Description:**
 ```markdown
 Implement the core skeleton structure of the SDK with all necessary classes, interfaces, and function signatures.
